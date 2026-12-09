@@ -1,16 +1,16 @@
 {
-  "version": "0.11.0",
+  "version": "0.11.1",
   "description": "Infer types for SQL queries from the database itself",
   "homepage": "https://reylo.dev",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/reylosql/reylo/releases/download/v0.11.0/reylo-win32-x64.tar.gz",
-      "hash": "67bae9a6193fb676b0018e2471b723da14359cc300fcc68a21b853df9c886eed"
+      "url": "https://github.com/reylosql/reylo/releases/download/v0.11.1/reylo-win32-x64.tar.gz",
+      "hash": "bb209df18cdec54e24a9102b46dc7e117d212dfdbad3954a3c84a899a8c5e3df"
     },
     "arm64": {
-      "url": "https://github.com/reylosql/reylo/releases/download/v0.11.0/reylo-win32-arm64.tar.gz",
-      "hash": "aba9475479d81a28bbcc5577d275449e8591f63b19b1440bcd5a8e17ecc93e70"
+      "url": "https://github.com/reylosql/reylo/releases/download/v0.11.1/reylo-win32-arm64.tar.gz",
+      "hash": "d39e7c2db7d238e2123f9ed3d6d193df98631786f77310ddf4bebb0597d24d8d"
     }
   },
   "bin": "reylo.exe",
